@@ -1,0 +1,7 @@
+echo "# Arena-Breakout-Lite-Optimizer" >> README.md 
+git init 
+git add README.md 
+git commit -m "перший коміт" 
+git branch -M main 
+git remote add origin https://github.com/wll-the-best/Arena-Breakout-Lite-Optimizer.git
+ git push -u origin main
